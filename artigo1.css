@@ -1,0 +1,146 @@
+/* ===== TOPO ===== */
+
+/* Rectangle 100 */
+.topo-retangulo {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  position: relative;
+}
+
+.topo-bg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Logo PMUP centralizada sobre Rectangle 100 */
+.logo-pmup {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 60px;
+  width: auto;
+  z-index: 5;
+}
+
+/* Rectangle 108 (superior e inferior) */
+.topo-retangulo-2 img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== IMAGEM DO TÚNEL ===== */
+
+.imagem-tunel-topo {
+  width: 100%;
+  overflow: hidden;
+  position: relative;  /* permite overlay e texto absolutos */
+}
+
+.tunel-topo-img {
+  width: 100%;
+  height: 229px;
+  object-fit: cover;
+  display: block;
+}
+
+/* RETÂNGULO ESCURO DO TAMANHO DA IMAGEM (FILL 75%, STROKE 100%) */
+.retangulo-sombra {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;                      /* ocupa toda a imagem */
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75);  /* fill 75% */
+  border: 1px solid #000000;        /* stroke 100% */
+  box-sizing: border-box;           /* borda para dentro */
+  z-index: 4;                       /* atrás do texto, na frente da imagem */
+}
+
+/* ===== TEXTO CENTRAL SOBRE A IMAGEM ===== */
+
+.texto-sobreposto {
+  position: absolute;
+  top: 50%;                       /* centro da imagem */
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 6;                     /* na frente do retângulo */
+}
+
+/* TÍTULO MAIS GROSSO E MAIOR */
+.titulo-artigo {
+  font-family: 'Poiret One', sans-serif;
+  font-size: 45px;                /* maior */
+  font-weight: 700;               /* "negrito" simulado */
+  color: #CBBA9E;
+  margin: 0;
+}
+
+/* AUTOR MAIS GROSSO E MAIOR */
+.autor-artigo {
+  font-family: 'Poiret One', sans-serif;
+  font-size: 28px;                /* maior */
+  font-weight: 600;
+  color: #CBBA9E;
+  margin-top: 10px;
+}
+
+/* ============================
+   SEÇÃO INTRODUÇÃO + LATERAL
+   ============================ */
+
+.secao-introducao {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 60px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+/* CAIXA DE TEXTO À ESQUERDA */
+.caixa-texto {
+  width: 60%;
+  color: #112820;   /* cor EXACTA do Figma */
+  font-family: 'Poiret One', sans-serif;
+}
+
+/* TÍTULOS (INTRODUÇÃO / O PROJETO EM DETALHES) */
+.titulo-introducao {
+  font-size: 20px;          /* igual ao Figma */
+  font-weight: 400;
+  margin: 0 0 15px 0;
+  color: #112820;
+}
+
+/* margem extra para "O PROJETO EM DETALHES" */
+.titulo-detalhes {
+  margin-top: 40px;
+}
+
+/* PARÁGRAFO DA INTRODUÇÃO */
+.texto-introducao {
+  font-size: 20px;          /* igual ao Figma */
+  font-weight: 400;
+  line-height: 1.6;
+  color: #112820;
+}
+
+/* CAIXA LATERAL COM IMAGEM */
+.caixa-lateral {
+  width: 35%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.caixa-lateral img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  object-fit: cover;
+}
